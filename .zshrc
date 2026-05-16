@@ -339,6 +339,14 @@ alias git-clean-br="git branch --merged | egrep -v \"(^\*|master|dev)\" | xargs 
 
 
 
+# This creates an alias "venv" that allows python3 to run in a local environment. `python3` by default
+# will run in the "externally managed" version for safety resions. For our purposes, we need to install
+# certain packages that are (usually) incompatable with the externally managed python version. To use
+# it, type "venv" as the alias, then your terminal session will "enter" into the new environment. See
+# the "setting_up_lang.md" file in this repo for more context.
+alias venv="python3 -m venv .venv && source .venv/bin/activate"
+
+
 
 # zsh auto-complete engine for command line arguments
 #autoload -Uz compinit
