@@ -118,6 +118,7 @@ alias rr='rerun --quiet -c -p "**/*.{rb,js,tsx,coffee,css,scss,sass,erb,html,ham
 # alias kitkill="ps aux | grep sewing | grep node_modules | awk '{print $2}' | xargs kill"
 alias create_release='/Users/markoates/Repos/blast/bin/programs/create_source_release'
 alias daemus='/Users/markoates/Repos/hexagon/bin/programs/daemus'
+
 alias d='daemus'
 alias sc='symlink_component'
 alias server='(cd /Users/markoates/Business/CLUBCATT/web_files && python3 /Users/markoates/Repos/ClubCatt/host/server.py)'
@@ -193,7 +194,8 @@ alias ff='~/Repos/blast/bin/programs/fancy_find'
 #alias fc='~/Repos/blast/bin/programs/fancy_command'
 alias fc='~/Repos/blast/bin/programs/fancy_list /Users/markoates/Repos/me/fancy_lists/fancy_commands.txt white'
 alias fcl='~/Repos/blast/bin/programs/fancy_component_lister'
-alias c='~/Repos/blast/bin/programs/fancy_component_lister'
+#alias c='~/Repos/blast/bin/programs/fancy_component_lister'
+alias c='(cd ~/Repos/GemLang && venv && python3 ai_supervisor_chat.py)'
 #alias fd='~/Repos/blast/bin/programs/fancy_docs'
 #alias fd='~/Repos/blast/bin/programs/fancy_list /Users/markoates/Repos/me/fancy_lists/fancy_docs.txt white'
 alias fd='~/Repos/blast/bin/programs/fancy_debug'
