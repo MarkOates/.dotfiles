@@ -242,9 +242,6 @@ function SetupDefault()
   " au Syntax * RainbowParenthesesLoadSquare
   " au Syntax * RainbowParenthesesLoadBraces
 
-  " wrap markdown
-  au BufRead,BufNewFile *.md setlocal textwidth=80
-
   " extension aliases
   au BufNewFile,BufRead *.es6 set filetype=javascript
 
@@ -354,3 +351,13 @@ endfunction
 
 
 call SetupDefault()
+
+
+" Disable the width limit globally
+set textwidth=0
+
+" Disable auto-wrapping of text globally
+set formatoptions-=tcro
+
+" Prevent filetype plugins from re-enabling width limits or auto-formatting magic
+autocmd FileType * setlocal textwidth=0 formatoptions-=tcro

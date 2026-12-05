@@ -74,3 +74,7 @@ export TERMINFO=/mingw64/share/terminfo
 
 
 cd ~/Repos
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/markoates/.local/bin:$PATH"

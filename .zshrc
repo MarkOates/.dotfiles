@@ -213,7 +213,7 @@ alias symlink_component='~/Repos/blast/bin/programs/symlink_component_from_anoth
 alias rename_component='~/Repos/blast/bin/programs/component_renamer'
 alias project_filename_generator='~/Repos/blast/bin/programs/project_filename_generator'
 alias lsq="find quintessence/**/*.q.*"
-alias bb="ruby /Users/markoates/Repos/beebot/lib/runner.rb"
+alias bb="/usr/bin/ruby /Users/markoates/Repos/beebot/lib/runner.rb"
 alias beebot="bb"
 alias project='_move_to_projects_dir'
 alias p="project"
@@ -355,3 +355,12 @@ alias venv="python3 -m venv .venv && source .venv/bin/activate"
 #compinit
 
 # source /Users/markoates/Repos/.dotfiles/compgens.zsh
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/markoates/.local/bin:$PATH"
+export PATH="/Users/markoates/.local/bin:$PATH"
+
+
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local
+
